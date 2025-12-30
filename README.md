@@ -1,0 +1,2 @@
+# CuteNotepad
+All things pink!!
